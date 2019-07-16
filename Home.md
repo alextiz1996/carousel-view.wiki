@@ -2,16 +2,26 @@
 
 create a new instance, need context carouselView instance and adapter
 
-```val adapter = SampleAdapter()
+```kotlin
+
+   val adapter = SampleAdapter()
+
 ```
 
-```val carousel = Carousel(this, carousel_view, adapter)
+
+```kotlin
+   
+   val carousel = Carousel(this, carousel_view, adapter)
+
 ```
 
 
 set orientation: first argument set orientation and second argument set reverse layout
 
-```carousel.setOrientation(CarouselView.HORIZONTAL, false)
+```kotlin 
+   
+   carousel.setOrientation(CarouselView.HORIZONTAL, false)
+
 ```  
 
 
